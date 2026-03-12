@@ -33,7 +33,7 @@ function generateRandom() {
     // generáljon számokat a megadott intervallumban
     let arr = [];
     for (let i = 0; i < count; i++) {
-        arr.push(Math.floor(Math.random() * 101) - 100);
+        arr.push(Math.floor(Math.random() * 101) - 50);
     }
 
     // beírja az input mezőbe
